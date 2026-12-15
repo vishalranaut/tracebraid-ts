@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "id": "api",
+      "duration": 2,
+      "needs": []
+    },
+    {
+      "id": "db",
+      "duration": 8,
+      "needs": [
+        "api"
+      ]
+    },
+    {
+      "id": "cache",
+      "duration": 3,
+      "needs": [
+        "api"
+      ]
+    },
+    {
+      "id": "reply",
+      "duration": 1,
+      "needs": [
+        "db",
+        "cache"
+      ]
+    }
+  ]
+}
